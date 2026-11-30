@@ -187,6 +187,7 @@ def ensure_seo_files():
         ("about.html", "0.9"),
         ("methodology.html", "0.9"),
         ("briefings.html", "0.8"),
+        ("forecast.html", "0.8"),
         ("contact.html", "0.7"),
     ]
     urls = []
@@ -223,7 +224,7 @@ def ensure_seo_files():
 
 
 def check_files():
-    for name in ("index.html", "methodology.html", "briefings.html", "about.html", "contact.html", "site-config.js", "robots.txt", "sitemap.xml", ".nojekyll"):
+    for name in ("index.html", "methodology.html", "briefings.html", "forecast.html", "about.html", "contact.html", "site-config.js", "robots.txt", "sitemap.xml", ".nojekyll"):
         if not os.path.exists(os.path.join(ROOT, name)):
             results["fail"].append(f"Missing required file: {name}")
 

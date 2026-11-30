@@ -11,6 +11,9 @@
 
   To add a briefing, copy one block inside "briefings" and paste it at the TOP
   of the list (newest first). The first two briefings appear on the home page.
+
+  To add a forecast, do the same inside "forecasts". Forecasts appear on the
+  Forecast page only.
 */
 window.SITE_CONFIG = {
   // Written briefing series (rename here when ready)
@@ -35,6 +38,14 @@ window.SITE_CONFIG = {
   // Written analytical briefings (newest first)
   briefings: [
     {
+      category: "Middle East · Federalism & Oil Bargaining",
+      title: "Iraq Demanded Kurdish Oil and Borders. Will Baghdad Share Control?",
+      date: "Nov 2026",
+      summary:
+        "Why Baghdad's November 24 order to take over the Kurdistan Region's border crossings and oil exports, which named no handover deadline or penalty, is likely an opening bargaining position before the interim oil-export agreements expire in January 2027.",
+      substackUrl: "https://paulspeacepark.substack.com/p/iraq-demanded-kurdish-oil-and-borders"
+    },
+    {
       category: "South Asia · Security & Illicit Economies",
       title: "The Gold Economy Behind Pakistan's Taliban Dilemma",
       date: "Nov 2026",
@@ -49,6 +60,19 @@ window.SITE_CONFIG = {
       summary:
         "How organized labor stepped into a fading French high school blockade wave and shifted the bargaining zone from classroom conditions and university admissions to wages and pensions.",
       substackUrl: "https://paulspeacepark.substack.com"
+    }
+  ],
+
+  // Published scenario forecasts (newest first), shown on the Forecast page.
+  // Same fields as a briefing.
+  forecasts: [
+    {
+      category: "Middle East · Oil Exports & Border Control",
+      title: "Scenario brief: Kurdistan Region oil exports and border crossings after January 31, 2027",
+      date: "Nov 2026",
+      summary:
+        "After the interim oil-export agreements expire on January 31, 2027, what operational arrangement will govern Kurdistan Region crude-oil exports and the Kurdistan Region's recognized border crossings?",
+      substackUrl: "https://paulspeacepark.substack.com/p/scenario-brief-kurdistan-region-oil"
     }
   ]
 };

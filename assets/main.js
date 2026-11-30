@@ -167,7 +167,7 @@
   }
 
   /* ---------- Written Analytical Briefings ---------- */
-  function briefingNode(b) {
+  function briefingNode(b, postLinkText) {
     var art = el("article", { "class": "briefing-card" });
     var metaParts = [];
     if (b.category) metaParts.push(b.category);
@@ -202,7 +202,7 @@
         href: targetUrl,
         target: "_blank",
         rel: "noopener"
-      }, isDirectPost ? "Read the Briefing on Substack" : "Read on Substack"));
+      }, isDirectPost ? (postLinkText || "Read the Briefing on Substack") : "Read on Substack"));
       art.appendChild(links);
     }
     return art;
@@ -215,6 +215,15 @@
       var items = mode === "featured" ? list.slice(0, 2) : list;
       box.innerHTML = "";
       items.forEach(function (b) { box.appendChild(briefingNode(b)); });
+    });
+  }
+
+  /* ---------- Published Scenario Forecasts (same card format) ---------- */
+  function renderForecasts() {
+    var list = Array.isArray(cfg.forecasts) ? cfg.forecasts : [];
+    qsa("[data-forecasts]").forEach(function (box) {
+      box.innerHTML = "";
+      list.forEach(function (f) { box.appendChild(briefingNode(f, "Read the Forecast on Substack")); });
     });
   }
 
@@ -426,6 +435,7 @@
   setupSeoAndSchema();
   applyConfig();
   renderBriefings();
+  renderForecasts();
   setupEmail();
   setupInquiry();
   setupMap();
