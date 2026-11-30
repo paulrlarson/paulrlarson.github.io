@@ -60,14 +60,6 @@ window.SITE_CONFIG = {
       summary:
         "Why Pakistan's demand for a written Taliban guarantee after the Kohat gold-mine police ambush runs into structural limits of verification, local resource capture, and cross-border enforcement.",
       substackUrl: "https://paulspeacepark.substack.com/p/the-gold-economy-behind-the-kohat"
-    },
-    {
-      category: "Europe · Civil Unrest & Bargaining",
-      title: "The Protest Hand-Off: How French Unions Absorbed a Student Movement",
-      date: "Nov 2026",
-      summary:
-        "How organized labor stepped into a fading French high school blockade wave and shifted the bargaining zone from classroom conditions and university admissions to wages and pensions.",
-      substackUrl: "https://paulspeacepark.substack.com"
     }
   ],
 
