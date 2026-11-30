@@ -46,6 +46,14 @@ window.SITE_CONFIG = {
       substackUrl: "https://paulspeacepark.substack.com/p/iraq-demanded-kurdish-oil-and-borders"
     },
     {
+      category: "Middle East · Armed Groups & State Authority",
+      title: "An Oil Scandal Brought Iraqi Troops Into Jurf al-Sakhar. The Armed Group There Kept Its Weapons.",
+      date: "Nov 2026",
+      summary:
+        "How an oil scandal let Iraq's prime minister move government forces into Jurf al-Sakhar under a deal that moved three government-funded brigades of Kataib Hezbollah but, as reported, left the group's other weapons unsettled.",
+      substackUrl: "https://paulspeacepark.substack.com/p/an-oil-scandal-brought-iraqi-troops"
+    },
+    {
       category: "South Asia · Security & Illicit Economies",
       title: "The Gold Economy Behind Pakistan's Taliban Dilemma",
       date: "Nov 2026",
