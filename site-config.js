@@ -13,7 +13,7 @@
   of the list (newest first). The first two briefings appear on the home page.
 
   To add a forecast, do the same inside "forecasts". Forecasts appear on the
-  Forecast page only.
+  Forecasts page only.
 */
 window.SITE_CONFIG = {
   // Written briefing series (rename here when ready)
@@ -37,6 +37,14 @@ window.SITE_CONFIG = {
 
   // Written analytical briefings (newest first)
   briefings: [
+    {
+      category: "Middle East · Security & Disarmament",
+      title: "Israel Holds the Gate on Gaza's New Force, and Nothing Yet Gives Hamas a Guarantee to Disarm",
+      date: "Dec 2026",
+      summary:
+        "Why Israel's November 29 approval of a pilot for the international force in Gaza, with each entry needing sign-off from three Israeli ministers, leaves Hamas's disarmament likely to stay stuck while no one promises safety to fighters who give up their weapons.",
+      substackUrl: "https://paulspeacepark.substack.com/p/israel-holds-the-gate-on-gazas-new"
+    },
     {
       category: "Middle East · Federalism & Oil Bargaining",
       title: "Iraq Demanded Kurdish Oil and Borders. Will Baghdad Share Control?",
@@ -63,9 +71,17 @@ window.SITE_CONFIG = {
     }
   ],
 
-  // Published scenario forecasts (newest first), shown on the Forecast page.
+  // Published scenario forecasts (newest first), shown on the Forecasts page.
   // Same fields as a briefing.
   forecasts: [
+    {
+      category: "Middle East · Security & Ceasefire",
+      title: "Scenario brief: who holds security in Gaza after March 1, 2027",
+      date: "Dec 2026",
+      summary:
+        "Once March 1, 2027 has passed, who will hold ground west of the Yellow Line, will foreign troops be stationed inside Gaza, and who will hold Hamas's weapons? The likeliest outcome is that today's division of Gaza is still in place.",
+      substackUrl: "https://paulspeacepark.substack.com/p/scenario-brief-who-holds-security"
+    },
     {
       category: "Middle East · Oil Exports & Border Control",
       title: "Scenario brief: Kurdistan Region oil exports and border crossings after January 31, 2027",

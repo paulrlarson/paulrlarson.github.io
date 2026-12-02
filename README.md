@@ -57,7 +57,7 @@ In `site-config.js`, copy one briefing block and paste it at the top of the `bri
 
 ## Add a new forecast
 
-In `site-config.js`, copy one block inside the `forecasts` list and paste it at the top, so the newest forecast comes first. The fields are the same as a briefing. Forecasts appear on the Forecast page only.
+In `site-config.js`, copy one block inside the `forecasts` list and paste it at the top, so the newest forecast comes first. The fields are the same as a briefing. Forecasts appear on the Forecasts page only.
 
 ## Optional settings in site-config.js
 
