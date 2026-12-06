@@ -9,7 +9,8 @@ A static website: plain HTML, CSS, and JavaScript with no build step. Any free s
 | `index.html` | Home page |
 | `methodology.html` | The three focus areas: approach, credentials, track record, and applications and exchanges |
 | `briefings.html` | How each briefing is built, plus written Substack analyses listed from `site-config.js` |
-| `forecast.html` | How each scenario forecast is built, plus published forecasts listed from `site-config.js` |
+| `scenarios.html` | How each scenario brief is built, plus published scenario briefs listed from `site-config.js` |
+| `forecast.html` | Redirect to `scenarios.html`, so old links keep working |
 | `about.html` | Executive profile and CV, keyboard-accessible field map, and print or save-as-PDF header |
 | `contact.html` | Connect page: topic-routed inquiry form, Copy Email button, LinkedIn, and Substack |
 | `404.html` | Page shown for a wrong address |
@@ -55,9 +56,9 @@ In `site-config.js`, copy one briefing block and paste it at the top of the `bri
 - Leave `substackUrl` as `""` to link to the main Substack publication home.
 - The first two briefings in the list appear on the home page.
 
-## Add a new forecast
+## Add a new scenario brief
 
-In `site-config.js`, copy one block inside the `forecasts` list and paste it at the top, so the newest forecast comes first. The fields are the same as a briefing. Forecasts appear on the Forecasts page only.
+In `site-config.js`, copy one block inside the `scenarios` list and paste it at the top, so the newest scenario brief comes first. The fields are the same as a briefing. Scenario briefs appear on the Scenarios page only.
 
 ## Optional settings in site-config.js
 
