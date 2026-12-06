@@ -38,6 +38,14 @@ window.SITE_CONFIG = {
   // Written analytical briefings (newest first)
   briefings: [
     {
+      category: "Southeast Asia · Accountability & Unrest",
+      title: "After Kendari, Who Gets Charged: The People Who Posted or the People Who Attacked?",
+      date: "Dec 2026",
+      summary:
+        "Three days after a mob attacked a Papuan student dormitory in Kendari on December 1, the only arrests were of two people who posted on social media, and no suspect had been named for the attack. Which offense gets charged next will show whether Indonesia repeats the 2019 pattern, when crowd members drew lighter sentences than Papuan students charged with treason.",
+      substackUrl: "https://paulspeacepark.substack.com/p/after-kendari-who-gets-charged-the"
+    },
+    {
       category: "Middle East · Security & Disarmament",
       title: "Israel Holds the Gate on Gaza's New Force, and Nothing Yet Gives Hamas a Guarantee to Disarm",
       date: "Dec 2026",
@@ -74,6 +82,14 @@ window.SITE_CONFIG = {
   // Published scenario briefs (newest first), shown on the Scenarios page.
   // Same fields as a briefing.
   scenarios: [
+    {
+      category: "Southeast Asia · Accountability & Policing",
+      title: "Scenario brief: who answers for the Kendari dormitory attack by March 4, 2027?",
+      date: "Dec 2026",
+      summary:
+        "By March 4, 2027, who will Indonesia have charged or disciplined over the attack on the Papuan student dormitory in Kendari and the police response? Four plausible scenarios, from speech charges only to charges for attackers and discipline for police, and what each means for the plans of the Indonesian government, foreign governments, companies, peace efforts and Papuans living outside Papua.",
+      substackUrl: "https://paulspeacepark.substack.com/p/scenario-brief-who-answers-for-the"
+    },
     {
       category: "Middle East · Security & Ceasefire",
       title: "Scenario brief: who holds security in Gaza after March 1, 2027",
