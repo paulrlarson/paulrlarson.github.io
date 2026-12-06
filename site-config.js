@@ -12,8 +12,8 @@
   To add a briefing, copy one block inside "briefings" and paste it at the TOP
   of the list (newest first). The first two briefings appear on the home page.
 
-  To add a forecast, do the same inside "forecasts". Forecasts appear on the
-  Forecasts page only.
+  To add a scenario brief, do the same inside "scenarios". Scenario briefs
+  appear on the Scenarios page only.
 */
 window.SITE_CONFIG = {
   // Written briefing series (rename here when ready)
@@ -71,9 +71,9 @@ window.SITE_CONFIG = {
     }
   ],
 
-  // Published scenario forecasts (newest first), shown on the Forecasts page.
+  // Published scenario briefs (newest first), shown on the Scenarios page.
   // Same fields as a briefing.
-  forecasts: [
+  scenarios: [
     {
       category: "Middle East · Security & Ceasefire",
       title: "Scenario brief: who holds security in Gaza after March 1, 2027",

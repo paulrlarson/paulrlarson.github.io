@@ -218,12 +218,12 @@
     });
   }
 
-  /* ---------- Published Scenario Forecasts (same card format) ---------- */
-  function renderForecasts() {
-    var list = Array.isArray(cfg.forecasts) ? cfg.forecasts : [];
-    qsa("[data-forecasts]").forEach(function (box) {
+  /* ---------- Published Scenario Briefs (same card format) ---------- */
+  function renderScenarios() {
+    var list = Array.isArray(cfg.scenarios) ? cfg.scenarios : [];
+    qsa("[data-scenarios]").forEach(function (box) {
       box.innerHTML = "";
-      list.forEach(function (f) { box.appendChild(briefingNode(f, "Read the Forecast on Substack")); });
+      list.forEach(function (f) { box.appendChild(briefingNode(f, "Read the Scenario Brief on Substack")); });
     });
   }
 
@@ -435,7 +435,7 @@
   setupSeoAndSchema();
   applyConfig();
   renderBriefings();
-  renderForecasts();
+  renderScenarios();
   setupEmail();
   setupInquiry();
   setupMap();
