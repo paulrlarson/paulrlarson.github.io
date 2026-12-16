@@ -8,9 +8,9 @@ A static website: plain HTML, CSS, and JavaScript with no build step. Any free s
 | --- | --- |
 | `index.html` | Home page |
 | `methodology.html` | The three focus areas: approach, credentials, track record, and applications and exchanges |
-| `briefings.html` | How each briefing is built, plus written Substack analyses listed from `site-config.js` |
-| `scenarios.html` | How each scenario brief is built, plus published scenario briefs listed from `site-config.js` |
-| `forecast.html` | Redirect to `scenarios.html`, so old links keep working |
+| `analysis.html` | Conflict Analysis (commentary): how each one is built, plus published pieces listed from `site-config.js` |
+| `assessment.html` | Conflict Assessment (briefing): how each one is built, published assessments, and the earlier scenario briefs, listed from `site-config.js` |
+| `briefings.html`, `scenarios.html`, `forecast.html` | Redirects to the new pages, so old links keep working |
 | `about.html` | Executive profile and CV, keyboard-accessible field map, and print or save-as-PDF header |
 | `contact.html` | Connect page: topic-routed inquiry form, Copy Email button, LinkedIn, and Substack |
 | `404.html` | Page shown for a wrong address |
@@ -28,7 +28,7 @@ Double-click `index.html` to open it in your browser. For the most accurate prev
 python3 -m http.server 8080
 ```
 
-## Rename the Substack briefing series
+## Rename the Substack series
 
 Open `site-config.js` and change these two lines:
 
@@ -37,28 +37,28 @@ seriesName: "Paul's Peace Park",
 substackUrl: "https://paulspeacepark.substack.com",
 ```
 
-Every page fills in the series name and Substack links from those lines. Also update the `substackUrl` inside each briefing if the Substack address changes.
+Every page fills in the series name and Substack links from those lines. Also update the `substackUrl` inside each card if the Substack address changes.
 
-## Add a new briefing
+## Add a new Conflict Analysis
 
-In `site-config.js`, copy one briefing block and paste it at the top of the `briefings` list, so the newest briefing comes first:
+In `site-config.js`, copy one block and paste it at the top of the `analyses` list, so the newest piece comes first:
 
 ```
 {
   category: "Region · Topic",
-  title: "Title of the new briefing",
+  title: "Title of the new piece",
   date: "Dec 2026",
-  summary: "One or two sentences on what the briefing analyzes.",
+  summary: "One or two sentences on what the piece argues.",
   substackUrl: "https://paulspeacepark.substack.com/p/the-post-slug"
 },
 ```
 
 - Leave `substackUrl` as `""` to link to the main Substack publication home.
-- The first two briefings in the list appear on the home page.
+- The first two pieces in the list appear on the home page.
 
-## Add a new scenario brief
+## Add a new Conflict Assessment
 
-In `site-config.js`, copy one block inside the `scenarios` list and paste it at the top, so the newest scenario brief comes first. The fields are the same as a briefing. Scenario briefs appear on the Scenarios page only.
+In `site-config.js`, add a block at the top of the `assessments` list, with the same fields as above. Assessments appear on the Conflict Assessment page; that page hides its "Published Conflict Assessments" section while the list is empty. The `scenarios` list holds the earlier stand-alone scenario briefs and is not added to any more, because each Conflict Assessment carries its own scenarios.
 
 ## Optional settings in site-config.js
 

@@ -166,7 +166,7 @@
     }
   }
 
-  /* ---------- Written Analytical Briefings ---------- */
+  /* ---------- Published cards (Conflict Analysis, Conflict Assessment, scenario briefs) ---------- */
   function briefingNode(b, postLinkText) {
     var art = el("article", { "class": "briefing-card" });
     var metaParts = [];
@@ -202,23 +202,34 @@
         href: targetUrl,
         target: "_blank",
         rel: "noopener"
-      }, isDirectPost ? (postLinkText || "Read the Briefing on Substack") : "Read on Substack"));
+      }, isDirectPost ? (postLinkText || "Read on Substack") : "Read on Substack"));
       art.appendChild(links);
     }
     return art;
   }
 
-  function renderBriefings() {
-    var list = Array.isArray(cfg.briefings) ? cfg.briefings : [];
-    qsa("[data-briefings]").forEach(function (box) {
-      var mode = box.getAttribute("data-briefings");
+  function renderAnalyses() {
+    var list = Array.isArray(cfg.analyses) ? cfg.analyses : [];
+    qsa("[data-analyses]").forEach(function (box) {
+      var mode = box.getAttribute("data-analyses");
       var items = mode === "featured" ? list.slice(0, 2) : list;
       box.innerHTML = "";
-      items.forEach(function (b) { box.appendChild(briefingNode(b)); });
+      items.forEach(function (b) { box.appendChild(briefingNode(b, "Read the Conflict Analysis on Substack")); });
     });
   }
 
-  /* ---------- Published Scenario Briefs (same card format) ---------- */
+  function renderAssessments() {
+    var list = Array.isArray(cfg.assessments) ? cfg.assessments : [];
+    qsa("[data-assessments]").forEach(function (box) {
+      box.innerHTML = "";
+      list.forEach(function (a) { box.appendChild(briefingNode(a, "Read the Conflict Assessment on Substack")); });
+    });
+    qsa('[data-hide-when-empty="assessments"]').forEach(function (sec) {
+      sec.hidden = list.length === 0;
+    });
+  }
+
+  /* ---------- Earlier scenario briefs (same card format) ---------- */
   function renderScenarios() {
     var list = Array.isArray(cfg.scenarios) ? cfg.scenarios : [];
     qsa("[data-scenarios]").forEach(function (box) {
@@ -434,7 +445,8 @@
 
   setupSeoAndSchema();
   applyConfig();
-  renderBriefings();
+  renderAnalyses();
+  renderAssessments();
   renderScenarios();
   setupEmail();
   setupInquiry();
