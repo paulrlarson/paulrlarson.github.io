@@ -2,21 +2,26 @@
   SITE CONFIG
   This is the one file to edit for routine updates.
 
-  To rename the Substack briefing series across the whole site, change:
+  To rename the Substack series across the whole site, change:
     seriesName, substackUrl
 
   To connect Formspree so the inquiry form submits directly on the page:
     1. Create a free form at https://formspree.io (recipient: your email)
     2. Paste the endpoint URL (e.g. "https://formspree.io/f/xyzabcde") into formspreeEndpoint below.
 
-  To add a briefing, copy one block inside "briefings" and paste it at the TOP
-  of the list (newest first). The first two briefings appear on the home page.
+  To add a Conflict Analysis (commentary), copy one block inside "analyses" and
+  paste it at the TOP of the list (newest first). The first two appear on the
+  home page.
 
-  To add a scenario brief, do the same inside "scenarios". Scenario briefs
-  appear on the Scenarios page only.
+  To add a Conflict Assessment (briefing), do the same inside "assessments".
+  Assessments appear on the Conflict Assessment page. While the list is empty,
+  that page hides its "Published Conflict Assessments" section.
+
+  "scenarios" holds the earlier stand-alone scenario briefs. The Conflict
+  Assessment now carries its own scenarios, so new scenario briefs are not added.
 */
 window.SITE_CONFIG = {
-  // Written briefing series (rename here when ready)
+  // Substack series (rename here when ready)
   seriesName: "Paul's Peace Park",
   substackUrl: "https://paulspeacepark.substack.com",
 
@@ -35,8 +40,8 @@ window.SITE_CONFIG = {
   // to send inquiries from the form directly. Leave empty to use the email app + one-click copy fallback.
   formspreeEndpoint: "",
 
-  // Written analytical briefings (newest first)
-  briefings: [
+  // Conflict Analysis: commentary pieces (newest first). First two show on the home page.
+  analyses: [
     {
       category: "Southeast Asia · Accountability & Unrest",
       title: "After Kendari, Who Gets Charged: The People Who Posted or the People Who Attacked?",
@@ -79,8 +84,12 @@ window.SITE_CONFIG = {
     }
   ],
 
-  // Published scenario briefs (newest first), shown on the Scenarios page.
-  // Same fields as a briefing.
+  // Conflict Assessment: briefings (newest first), shown on the Conflict Assessment page.
+  // Same fields as an analysis.
+  assessments: [],
+
+  // Earlier stand-alone scenario briefs (newest first), listed on the Conflict
+  // Assessment page under "Earlier Scenario Briefs". Same fields as an analysis.
   scenarios: [
     {
       category: "Southeast Asia · Accountability & Policing",
