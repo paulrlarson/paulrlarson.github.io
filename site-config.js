@@ -43,6 +43,14 @@ window.SITE_CONFIG = {
   // Conflict Analysis: commentary pieces (newest first). First two show on the home page.
   analyses: [
     {
+      category: "Latin America · Armed Groups & Civilian Protection",
+      title: "Colombia Offers Armed Groups Only Surrender, as Drone Attacks Rise",
+      date: "Dec 2026",
+      summary:
+        "Why Colombia's all-out offensive after a week of drone attacks and the Padilla massacre offers armed groups only surrender and nothing for holding back, when the 1990 to 1991 submission policy tied less pressure to restraint, and why civilians pay where police and Army posts stand beside their homes.",
+      substackUrl: "https://paulspeacepark.substack.com/p/colombia-offers-armed-groups-only"
+    },
+    {
       category: "Southeast Asia · Accountability & Unrest",
       title: "After Kendari, Who Gets Charged: The People Who Posted or the People Who Attacked?",
       date: "Dec 2026",
@@ -86,7 +94,16 @@ window.SITE_CONFIG = {
 
   // Conflict Assessment: briefings (newest first), shown on the Conflict Assessment page.
   // Same fields as an analysis.
-  assessments: [],
+  assessments: [
+    {
+      category: "Latin America · Armed Groups & Civilian Protection",
+      title: "Conflict Assessment: Colombia's week of attacks, and what could follow by June 2027",
+      date: "Dec 2026",
+      summary:
+        "From December 9 to 15, 2026, drones and gunmen struck from Pasto to Padilla and Inzá, killing at least 13 people at a party and wounding 63 at a town fair. Five plausible scenarios through June 16, 2027, what each means for Colombian authorities, communities, hospitals, foreign governments, and companies, and where negotiations could open.",
+      substackUrl: "https://paulspeacepark.substack.com/p/conflict-assessment-colombias-week"
+    }
+  ],
 
   // Earlier stand-alone scenario briefs (newest first), listed on the Conflict
   // Assessment page under "Earlier Scenario Briefs". Same fields as an analysis.
