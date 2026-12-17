@@ -43,6 +43,14 @@ window.SITE_CONFIG = {
   // Conflict Analysis: commentary pieces (newest first). First two show on the home page.
   analyses: [
     {
+      category: "Latin America · Armed Groups & Civilian Protection",
+      title: "Colombia Offers Armed Groups Only Surrender, as Drone Attacks Rise",
+      date: "Dec 2026",
+      summary:
+        "Why Colombia's all-out offensive after a week of drone attacks and the Padilla massacre offers armed groups only surrender and nothing for holding back, when the 1990 to 1991 submission policy tied less pressure to restraint, and why civilians pay where police and Army posts stand beside their homes.",
+      substackUrl: "https://paulspeacepark.substack.com/p/colombia-offers-armed-groups-only"
+    },
+    {
       category: "Southeast Asia · Accountability & Unrest",
       title: "After Kendari, Who Gets Charged: The People Who Posted or the People Who Attacked?",
       date: "Dec 2026",
