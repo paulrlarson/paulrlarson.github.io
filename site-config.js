@@ -86,7 +86,16 @@ window.SITE_CONFIG = {
 
   // Conflict Assessment: briefings (newest first), shown on the Conflict Assessment page.
   // Same fields as an analysis.
-  assessments: [],
+  assessments: [
+    {
+      category: "Latin America · Armed Groups & Civilian Protection",
+      title: "Conflict Assessment: Colombia's week of attacks, and what could follow by June 2027",
+      date: "Dec 2026",
+      summary:
+        "From December 9 to 15, 2026, drones and gunmen struck from Pasto to Padilla and Inzá, killing at least 13 people at a party and wounding 63 at a town fair. Five plausible scenarios through June 16, 2027, what each means for Colombian authorities, communities, hospitals, foreign governments, and companies, and where negotiations could open.",
+      substackUrl: "https://paulspeacepark.substack.com/p/conflict-assessment-colombias-week"
+    }
+  ],
 
   // Earlier stand-alone scenario briefs (newest first), listed on the Conflict
   // Assessment page under "Earlier Scenario Briefs". Same fields as an analysis.
