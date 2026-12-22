@@ -52,10 +52,10 @@ window.SITE_CONFIG = {
     },
     {
       category: "Southeast Asia · Accountability & Unrest",
-      title: "After Kendari, Who Gets Charged: The People Who Posted or the People Who Attacked?",
+      title: "Most of Those Sheltering After Wamena's Riots Were Not Papuan",
       date: "Dec 2026",
       summary:
-        "Three days after a mob attacked a Papuan student dormitory in Kendari on December 1, the only arrests were of two people who posted on social media, and no suspect had been named for the attack. Which offense gets charged next will show whether Indonesia repeats the 2019 pattern, when crowd members drew lighter sentences than Papuan students charged with treason.",
+        "The riots across Papua followed a false toll of Papuan dead, but most of those sheltering in Wamena, the deadliest site, were migrants. As of December 4, police had arrested two people over online posts and named no suspect in the December 1 attack on a Papuan student dormitory in Kendari. Why protection must cover both groups, and why the pace of the inquiry will test fairness.",
       substackUrl: "https://paulspeacepark.substack.com/p/after-kendari-who-gets-charged-the"
     },
     {
@@ -102,20 +102,20 @@ window.SITE_CONFIG = {
       summary:
         "From December 9 to 15, 2026, drones and gunmen struck from Pasto to Padilla and Inzá, killing at least 13 people at a party and wounding 63 at a town fair. Five plausible scenarios through June 16, 2027, what each means for Colombian authorities, communities, hospitals, foreign governments, and companies, and where negotiations could open.",
       substackUrl: "https://paulspeacepark.substack.com/p/conflict-assessment-colombias-week"
+    },
+    {
+      category: "Southeast Asia · Accountability & Policing",
+      title: "Conflict Assessment: the Kendari dormitory attack and the Papua killings, and what could follow by March 3, 2027",
+      date: "Dec 2026",
+      summary:
+        "An attack on a Papuan student dormitory in Kendari on December 1, 2026, was followed by killings and arson across Papua that left 62 dead there by December 4. Four plausible scenarios through March 3, 2027, from one-sided justice and a tense quiet to a highland offensive that sets off reprisals, with the first sign to watch for in each.",
+      substackUrl: "https://paulspeacepark.substack.com/p/scenario-brief-who-answers-for-the"
     }
   ],
 
   // Earlier stand-alone scenario briefs (newest first), listed on the Conflict
   // Assessment page under "Earlier Scenario Briefs". Same fields as an analysis.
   scenarios: [
-    {
-      category: "Southeast Asia · Accountability & Policing",
-      title: "Scenario brief: who answers for the Kendari dormitory attack by March 4, 2027?",
-      date: "Dec 2026",
-      summary:
-        "By March 4, 2027, who will Indonesia have charged or disciplined over the attack on the Papuan student dormitory in Kendari and the police response? Four plausible scenarios, from speech charges only to charges for attackers and discipline for police, and what each means for the plans of the Indonesian government, foreign governments, companies, peace efforts and Papuans living outside Papua.",
-      substackUrl: "https://paulspeacepark.substack.com/p/scenario-brief-who-answers-for-the"
-    },
     {
       category: "Middle East · Security & Ceasefire",
       title: "Scenario brief: who holds security in Gaza after March 1, 2027",
