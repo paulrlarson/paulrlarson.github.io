@@ -44,10 +44,10 @@ window.SITE_CONFIG = {
   analyses: [
     {
       category: "Latin America · Armed Groups & Civilian Protection",
-      title: "Colombia Offers Armed Groups Only Surrender, as Drone Attacks Rise",
+      title: "Colombia Was Warned About the Drones. The Response Fell Short.",
       date: "Dec 2026",
       summary:
-        "Why Colombia's all-out offensive after a week of drone attacks and the Padilla massacre offers armed groups only surrender and nothing for holding back, when the 1990 to 1991 submission policy tied less pressure to restraint, and why civilians pay where police and Army posts stand beside their homes.",
+        "Colombia's Ombudsman issued 30 warnings about drones from 2024 to December 2026 and says the state's response has not kept pace. Why one named official should act on each warning, why some police posts should move away from homes, and why a new law gives armed groups little reason to stop fighting.",
       substackUrl: "https://paulspeacepark.substack.com/p/colombia-offers-armed-groups-only"
     },
     {
@@ -97,10 +97,10 @@ window.SITE_CONFIG = {
   assessments: [
     {
       category: "Latin America · Armed Groups & Civilian Protection",
-      title: "Conflict Assessment: Colombia's week of attacks, and what could follow by June 2027",
+      title: "Conflict Assessment: Colombia's week of attacks, and what could follow by June 16, 2027",
       date: "Dec 2026",
       summary:
-        "From December 9 to 15, 2026, drones and gunmen struck from Pasto to Padilla and Inzá, killing at least 13 people at a party and wounding 63 at a town fair. Five plausible scenarios through June 16, 2027, what each means for Colombian authorities, communities, hospitals, foreign governments, and companies, and where negotiations could open.",
+        "From December 9 to 15, 2026, attacks hit four departments of Colombia, and the deadliest killed 15 people at a gathering of friends in Padilla. Four plausible scenarios to June 16, 2027, what each means for the government, security forces, communities, and armed groups, the signs to watch, and 13 recommendations.",
       substackUrl: "https://paulspeacepark.substack.com/p/conflict-assessment-colombias-week"
     },
     {
